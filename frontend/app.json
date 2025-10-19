@@ -38,7 +38,9 @@
           "photosPermission": "The app needs access to your photos to upload documents and car images.",
           "cameraPermission": "The app needs access to your camera to take photos of documents."
         }
-      ]
+      ],
+      "expo-font",
+      "expo-web-browser"
     ],
     "extra": {
       "router": {
